@@ -87,6 +87,7 @@
 {"id":"d_mw2a3w4ha1rok_2026-11-30","k":"d","h":"mw2a3w4ha1rok","d":"2026-11-30","f":1,"u":1796182709947},
 {"id":"d_mw2a3w4ha1rok_2026-12-01","k":"d","h":"mw2a3w4ha1rok","d":"2026-12-01","f":1,"u":1796182712035},
 {"id":"d_mw2a3w4ha1rok_2026-12-02","k":"d","h":"mw2a3w4ha1rok","d":"2026-12-02","f":1,"u":1796262264388},
+{"id":"d_mw2a3w4ha1rok_2026-12-03","k":"d","h":"mw2a3w4ha1rok","d":"2026-12-03","f":1,"u":1796307149326},
 {"id":"d_mw2a4cjl2fwi8_2026-11-04","del":true,"u":1794319293992},
 {"id":"d_mw2a4cjl2fwi8_2026-11-05","del":true,"u":1794319293992},
 {"id":"d_mw2a4cjl2fwi8_2026-11-06","del":true,"u":1794319293992},
@@ -124,6 +125,7 @@
 {"id":"mw2a4cjl2fwi8","del":true,"u":1794319293992},
 {"id":"mwarevcacfp9i","k":"h","name":"Progressive Focus Period (🎯3hrs x 2Mains focus)","c":1794319350058,"u":1794319350058},
 {"id":"mx5kupfdjd32g","k":"h","name":"Alternate days Steam / Heating","c":1796182783033,"u":1796182783034},
+{"id":"mx7mwoakjlxa9","k":"h","name":"Speak 5mins with chatgpt as english coach","c":1796307166460,"u":1796307166460},
 {"id":"n_mw2a3w4ha1rok_2026-11-11","k":"n","h":"mw2a3w4ha1rok","d":"2026-11-11","t":"7round rep1","u":1794407396877},
 {"id":"n_mw2a3w4ha1rok_2026-11-14","k":"n","h":"mw2a3w4ha1rok","d":"2026-11-14","t":"7round x1","u":1794665073508},
 {"id":"n_mw2a3w4ha1rok_2026-11-15","k":"n","h":"mw2a3w4ha1rok","d":"2026-11-15","t":"7round x1","u":1794750212165},
@@ -131,6 +133,7 @@
 {"id":"n_mwarevcacfp9i_2026-11-11","k":"n","h":"mwarevcacfp9i","d":"2026-11-11","t":"110m x 2","u":1794412240346},
 {"id":"n_mwarevcacfp9i_2026-11-12","k":"n","h":"mwarevcacfp9i","d":"2026-11-12","t":"110m x 2","u":1794502738621},
 {"id":"n_mwarevcacfp9i_2026-11-13","k":"n","h":"mwarevcacfp9i","d":"2026-11-13","t":"110mx1","u":1794620161652},
-{"id":"n_mwarevcacfp9i_2026-11-14","k":"n","h":"mwarevcacfp9i","d":"2026-11-14","t":"110m x 2","u":1794665125066}
+{"id":"n_mwarevcacfp9i_2026-11-14","k":"n","h":"mwarevcacfp9i","d":"2026-11-14","t":"110m x 2","u":1794665125066},
+{"id":"n_mwarevcacfp9i_2026-11-24","k":"n","h":"mwarevcacfp9i","d":"2026-11-24","t":"110m x 2","u":1795509989577}
 ]
 }
